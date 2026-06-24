@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pathline — Learn to code, one project at a time</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28">
+            <circle cx="6" cy="14" r="3.4" fill="currentColor"/>
+            <circle cx="22" cy="14" r="3.4" fill="currentColor"/>
+            <path d="M9 14 H19" stroke="currentColor" stroke-width="2" stroke-dasharray="3 3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        Pathline
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#build">What you'll build</a>
+        <a href="#path">The path</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <a href="#pricing" class="btn btn-primary nav-cta">Start learning</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="container grid hero-grid">
+
+        <div class="hero-copy">
+          <p class="label eyebrow">A project-based intro to the web</p>
+          <h1>
+            Your first landing<br>
+            page, built <em>line<br>
+            by line.</em>
+          </h1>
+          <p class="hero-sub">
+            Pathline teaches HTML &amp; CSS through one real project: a landing
+            page you design yourself. Columns, sections, spacing, color —
+            you'll learn why each rule exists, not just where to paste it.
+          </p>
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary">Start learning — free</a>
+            <a href="#path" class="btn btn-ghost">See the path ↓</a>
+          </div>
+          <p class="hero-trust">No setup. No prior experience. Just a browser.</p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="card code-card">
+            <div class="code-card-bar">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="label code-card-title">index.html</span>
+            </div>
+            <pre class="code-card-body"><code><span class="tok-tag">&lt;section</span> <span class="tok-attr">class</span>=<span class="tok-str">"hero"</span><span class="tok-tag">&gt;</span>
+  <span class="tok-tag">&lt;h1&gt;</span>Build something
+  real.<span class="tok-tag">&lt;/h1&gt;</span>
+  <span class="tok-tag">&lt;p&gt;</span>Three columns.
+  One footer.<span class="tok-tag">&lt;/p&gt;</span>
+<span class="tok-tag">&lt;/section&gt;</span></code></pre>
+          </div>
+          <div class="card hero-badge">
+            <strong>01</strong>
+            <span>Module one ships<br>in under an hour</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div class="container grid grid-4 stats-grid">
+        <div class="stat"><span class="stat-num">3</span><span class="stat-label">core modules</span></div>
+        <div class="stat"><span class="stat-num">0</span><span class="stat-label">installs required</span></div>
+        <div class="stat"><span class="stat-num">1</span><span class="stat-label">real page you ship</span></div>
+        <div class="stat"><span class="stat-num">∞</span><span class="stat-label">color palettes to try</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="build">
+      <div class="container">
+        <div class="section-head">
+          <p class="label eyebrow">What you'll build</p>
+          <h2>Every concept, inside one page.</h2>
+          <p class="section-sub">
+            A landing page packs in the fundamentals beginners need most —
+            so that's the only project you'll need.
+          </p>
+        </div>
+
+        <div class="grid grid-3">
+
+          <article class="card card-bordered feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
+                <rect x="6" y="8" width="9" height="24" rx="2" stroke="currentColor" stroke-width="2"/>
+                <rect x="17" y="8" width="9" height="24" rx="2" stroke="currentColor" stroke-width="2"/>
+                <rect x="28" y="8" width="6" height="24" rx="2" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>Columns &amp; sections</h3>
+            <p>
+              Divide a page into header, hero, content, and footer — then split
+              any section into balanced columns with Flexbox and Grid.
+            </p>
+          </article>
+
+          <article class="card card-bordered feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
+                <rect x="6" y="6" width="28" height="28" rx="3" stroke="currentColor" stroke-width="2"/>
+                <rect x="13" y="13" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2" stroke-dasharray="2.5 2.5"/>
+              </svg>
+            </div>
+            <h3>Spacing &amp; alignment</h3>
+            <p>
+              Learn why elements overlap when padding and box-sizing are
+              ignored — and how a consistent spacing scale fixes it for good.
+            </p>
+          </article>
+
+          <article class="card card-bordered feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
+                <circle cx="14" cy="14" r="7" stroke="currentColor" stroke-width="2"/>
+                <circle cx="26" cy="26" r="7" stroke="currentColor" stroke-width="2"/>
+                <path d="M19 19 L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Color &amp; hierarchy</h3>
+            <p>
+              Pick a palette with intention, then use it to guide the eye —
+              from headline, to body copy, to the one button that matters.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section path-section" id="path">
+      <div class="container">
+        <div class="section-head">
+          <p class="label eyebrow">The path</p>
+          <h2>Three modules. One straight line to done.</h2>
+        </div>
+
+        <div class="path-track">
+          <svg class="path-line" viewBox="0 0 100 600" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M50,20 L50,580" stroke="currentColor" stroke-width="2" stroke-dasharray="1 10" stroke-linecap="round"/>
+          </svg>
+
+          <ol class="stack path-list">
+            <li class="path-step">
+              <span class="path-num">01</span>
+              <div class="path-content">
+                <h3>Lay the structure</h3>
+                <p>
+                  Mark up a header, a footer, and the sections between them.
+                  No styling yet — just clean, semantic HTML that means what it says.
+                </p>
+              </div>
+            </li>
+
+            <li class="path-step">
+              <span class="path-num">02</span>
+              <div class="path-content">
+                <h3>Arrange &amp; divide</h3>
+                <p>
+                  Turn flat sections into columns. Place a navbar, balance a
+                  hero, and line up cards without anything drifting or overlapping.
+                </p>
+              </div>
+            </li>
+
+            <li class="path-step">
+              <span class="path-num">03</span>
+              <div class="path-content">
+                <h3>Make it yours</h3>
+                <p>
+                  Choose a palette, set a type scale, and tune the padding
+                  until the page feels considered — not just complete.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" id="pricing">
+      <div class="container cta-inner">
+        <p class="label eyebrow eyebrow-light">Ready when you are</p>
+        <h2>Start with module one — it's free.</h2>
+        <p class="cta-sub">
+          Finish the full path for a one-time $19. No subscriptions,
+          no recurring charges, just three modules you keep forever.
+        </p>
+        <div class="hero-actions cta-actions">
+          <a href="#" class="btn btn-primary">Start module one — free</a>
+          <a href="#" class="btn btn-ghost">Unlock all 3 — $19</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container grid footer-grid">
+
+      <div class="footer-brand">
+        <a href="#top" class="logo">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 28 28" width="24" height="24">
+              <circle cx="6" cy="14" r="3.4" fill="currentColor"/>
+              <circle cx="22" cy="14" r="3.4" fill="currentColor"/>
+              <path d="M9 14 H19" stroke="currentColor" stroke-width="2" stroke-dasharray="3 3" stroke-linecap="round"/>
+            </svg>
+          </span>
+          Pathline
+        </a>
+        <p>A project-based intro to the web. Built for beginners, one section at a time.</p>
+      </div>
+
+      <div class="stack footer-col">
+        <h4 class="label">Learn</h4>
+        <a href="#build">What you'll build</a>
+        <a href="#path">The path</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <div class="stack footer-col">
+        <h4 class="label">Resources</h4>
+        <a href="#">HTML reference</a>
+        <a href="#">CSS reference</a>
+        <a href="#">Community forum</a>
+      </div>
+
+      <div class="stack footer-col">
+        <h4 class="label">Company</h4>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Terms</a>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Pathline. Built with HTML &amp; CSS — naturally.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
